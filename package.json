@@ -1,7 +1,7 @@
 {
 	"name": "@juandbc/festivos-colombia",
 	"version": "1.4.1",
-	"description": "Módulo para obtener los días festivos de Colombia.",
+	"description": "Módulo JavaScript para obtener los días festivos de Colombia. Basado en la ley 51 de 1983.",
 	"type": "module",
 	"main": "dist/cjs/index.js",
 	"module": "dist/esm/index.js",
@@ -19,7 +19,6 @@
 		}
 	},
 	"files": [
-		"src",
 		"dist",
 		"README.md",
 		"LICENSE.md"
@@ -27,11 +26,11 @@
 	"scripts": {
 		"build:esm": "tsc --project tsconfig.esm.json",
 		"build:cjs": "tsc --project tsconfig.cjs.json",
-		"build": "pnpm run build:esm && pnpm run build:cjs",
+		"build": "npm run build:esm && npm run build:cjs",
 		"docs": "typedoc --out docs src/index.ts",
 		"postbuild:cjs": "echo '{\"type\":\"commonjs\"}' > dist/cjs/package.json",
 		"version": "node scripts/update-jsr.cjs",
-		"test": "pnpx jest"
+		"test": "npx jest"
 	},
 	"engines": {
 		"node": ">=22"
@@ -51,7 +50,7 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/juandbc/festivos-colombia.git"
+		"url": "git+https://github.com/juandbc/festivos-colombia.git"
 	},
 	"bugs": {
 		"type": "git",

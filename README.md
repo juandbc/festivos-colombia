@@ -1,43 +1,48 @@
 # FESTIVOS COLOMBIA
 
 Módulo de JavaScript para obtener los días festivos de Colombia.
-[Basado en la ley 51 de 1983](http://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=4954).
+[Basado en la ley 51 de 1983](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954).
 
 ## Instalación
 
 Requiere **Node.js >= 22**.
 
-```bash
-npm install festivos-colombia
-```
-
 > [!IMPORTANT]
-> La versión publicada del proyecto en NPM está desactualizada (1.0.0) debido a que perdí mi cuenta.
-> Cuando recupere la propiedad del paquete, actualizaré las versiones. Mientras tanto, realizar la
-> instalación desde GitHub o ![JSR](https://img.shields.io/badge/jsr-black?style=for-the-badge&logo=JSR)
+> [La versión (0.0.1) publicada del paquete en NPM está desactualizada](https://www.npmjs.com/package/festivos-colombia?activeTab=readme)
+> y no puedo publicar las nuevas versiones bajo ese paquete global
+> debido a que borré mi anterior usuario y se perdió el enlace OAuth con mi cuenta GitHub.
 
 
 ![NPM](https://img.shields.io/badge/npm-red?style=for-the-badge&logo=npm)
 ```bash
+npm install @juandbc/festivos-colombia
 npm install git+https://github.com/juandbc/festivos-colombia
 npx jsr add @juandbc/festivos-colombia
 ```
 ![pnpm](https://img.shields.io/badge/pnpm-white?style=for-the-badge&logo=pnpm)
 ```bash
 pnpm install git+https://github.com/juandbc/festivos-colombia
+pnpm install @juandbc/festivos-colombia
 pnpx jsr add @juandbc/festivos-colombia
+```
+
+![Deno](https://img.shields.io/badge/deno-black?style=for-the-badge&logo=deno)
+```bash
+deno add npm:@juandbc/festivos-colombia
+deno add jsr:@juandbc/festivos-colombia
 ```
 
 ![Bun](https://img.shields.io/badge/bun-black?style=for-the-badge&logo=bun)
 ```bash
-bun add github:juandbc/festivos-colombia
 bun add git@github.com:juandbc/festivos-colombia.git
-bun install git+https://github.com/juandbc/festivos-colombia
+bun install @juandbc/festivos-colombia
 bunx jsr add @juandbc/festivos-colombia
 ```
+
 ![Yarn](https://img.shields.io/badge/yarn-white?style=for-the-badge&logo=yarn)
 ```bash
 yarn add juandbc@git@github.com:juandbc/festivos-colombia.git
+yarn add @juandbc/festivos-colombia
 yarn add jsr:@juandbc/festivos-colombia
 ```
 
