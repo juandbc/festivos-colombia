@@ -26,17 +26,16 @@
 	"scripts": {
 		"build:esm": "tsc --project tsconfig.esm.json",
 		"build:cjs": "tsc --project tsconfig.cjs.json",
-		"build": "npm run build:esm && npm run build:cjs",
+		"build": "pnpm run build:esm && pnpm run build:cjs",
 		"docs": "typedoc --out docs src/index.ts",
 		"postbuild:cjs": "echo '{\"type\":\"commonjs\"}' > dist/cjs/package.json",
+		"publish:github": "",
+		"publish:npm": "",
 		"version": "node scripts/update-jsr.cjs",
-		"test": "npx jest"
+		"test": "pnpx jest"
 	},
 	"engines": {
 		"node": ">=22"
-	},
-	"publishConfig": {
-		"registry": "https://npm.pkg.github.com"
 	},
 	"keywords": [
 		"colombia",
