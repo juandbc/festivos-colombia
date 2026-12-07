@@ -5,8 +5,9 @@ on:
     branches: ["master"]
   pull_request:
     branches: ["master"]
-    path:
+    paths:
       - '**/*.ts'
+      - "package*.json"
 
   workflow_dispatch:
 
